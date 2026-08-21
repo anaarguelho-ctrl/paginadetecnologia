@@ -1,0 +1,2 @@
+# paginadetecnologia
+repositorio de tecnologia
